@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+report.md
+report.json
+# Never commit real logs
+*.log
+!data/sample_auth.log
